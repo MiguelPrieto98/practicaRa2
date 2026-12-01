@@ -9,11 +9,11 @@
 
     <TextView
         android:id="@+id/tituloMainActivity"
-        android:layout_width="212dp"
-        android:layout_height="25dp"
+        android:layout_width="367dp"
+        android:layout_height="19dp"
         android:layout_marginStart="16dp"
-        android:layout_marginTop="31dp"
-        android:layout_marginBottom="6dp"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="3dp"
         android:text="@string/tvTituloMainActivity"
         app:layout_constraintBottom_toTopOf="@+id/listaMainActivity"
         app:layout_constraintStart_toStartOf="parent"
@@ -23,23 +23,35 @@
         android:id="@+id/listaMainActivity"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        android:layout_marginStart="37dp"
-        android:layout_marginEnd="37dp"
-        android:layout_marginBottom="3dp"
-        app:layout_constraintBottom_toTopOf="@+id/btSumar"
+        android:layout_marginStart="21dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="11dp"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/tituloMainActivity"
         app:layout_constraintTop_toBottomOf="@+id/tituloMainActivity" />
 
-    <Button
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/btSumar"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="8dp"
-        android:text="@string/botonMainActivity"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="4dp"
+        android:layout_marginBottom="5dp"
+        android:clickable="true"
+        android:contentDescription="@string/botonMainActivity"
+        app:layout_constraintBottom_toBottomOf="@+id/listaMainActivity"
+        app:layout_constraintEnd_toEndOf="@+id/listaMainActivity"
+        app:srcCompat="@android:drawable/ic_input_add" />
+
+    <TextView
+        android:id="@+id/tvListaVacia"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/RadioButtonC"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="parent"
+        app:layout_constraintEnd_toStartOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/listaMainActivity" />
+        app:layout_constraintTop_toTopOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

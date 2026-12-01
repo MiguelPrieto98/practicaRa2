@@ -17,4 +17,5 @@
     <string name="radioButtonB">Inspirado en hechos reales</string>
     <string name="RadioButtonC">Sin explicacion</string>
     <string name="radioButtonD">Mitologia</string>
+    <string name="tvListaVacia">Lista Vacia</string>
 </resources>
