@@ -47,7 +47,7 @@
         android:id="@+id/tvListaVacia"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/RadioButtonC"
+        android:text="@string/rbSinexp"
         android:visibility="gone"
         app:layout_constraintBottom_toTopOf="parent"
         app:layout_constraintEnd_toStartOf="parent"

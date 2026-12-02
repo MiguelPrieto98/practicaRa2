@@ -76,36 +76,36 @@
             android:id="@+id/radioGroupVeracidad"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:checkedButton="@id/radioButton1"
+            android:checkedButton="@id/rbFiccion"
             android:orientation="vertical">
 
             <RadioButton
-                android:id="@+id/radioButton1"
+                android:id="@+id/rbFiccion"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:minHeight="48dp"
-                android:text="@string/radioButtonA" />
+                android:text="@string/rbFiccion" />
 
             <RadioButton
-                android:id="@+id/radioButton2"
+                android:id="@+id/rbHechos"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:minHeight="48dp"
-                android:text="@string/radioButtonB" />
+                android:text="@string/rbHechos" />
 
             <RadioButton
-                android:id="@+id/radioButton3"
+                android:id="@+id/rbMitilogy"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:minHeight="48dp"
-                android:text="@string/radioButtonD" />
+                android:text="@string/rbMitologia" />
 
             <RadioButton
-                android:id="@+id/radioButton4"
+                android:id="@+id/rbSinExp"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:minHeight="48dp"
-                android:text="@string/RadioButtonC" />
+                android:text="@string/rbSinexp" />
         </RadioGroup>
 
         <CheckBox

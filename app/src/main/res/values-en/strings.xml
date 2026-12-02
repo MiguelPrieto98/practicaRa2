@@ -14,9 +14,12 @@
     <string name="botonBorrar">Delete</string>
     <string name="textoInvestigacion">Investigated/visited</string>
     <string name="textVerificado">verified</string>
-    <string name="radioButtonA">Fiction</string>
-    <string name="radioButtonB">Inspired by true events</string>
-    <string name="RadioButtonC">without explanation</string>
-    <string name="radioButtonD">Mythology</string>
+    <string name="rbFiccion">Fiction</string>
+    <string name="rbHechos">Inspired by true events</string>
+    <string name="rbSinexp">without explanation</string>
+    <string name="rbMitologia">Mythology</string>
+    <string name="tvListaVacia">Empty list</string>
+    <string name="txErrorTitle">Fill in the title</string>
+    <string name="txErrorLocate">Fill in the location</string>
 
 </resources>

@@ -13,9 +13,12 @@
     <string name="botonBorrar">Borrar</string>
     <string name="textoInvestigacion">Invetigado/visitado</string>
     <string name="textVerificado">Verificado</string>
-    <string name="radioButtonA">Ficción</string>
-    <string name="radioButtonB">Inspirado en hechos reales</string>
-    <string name="RadioButtonC">Sin explicacion</string>
-    <string name="radioButtonD">Mitologia</string>
+    <string name="rbFiccion">Ficción</string>
+    <string name="rbHechos">Inspirado en hechos reales</string>
+    <string name="rbSinexp">Sin explicacion</string>
+    <string name="rbMitologia">Mitologia</string>
     <string name="tvListaVacia">Lista Vacia</string>
+    <string name="txErrorTitle">Rellene el titulo</string>
+    <string name="txErrorLocate">Rellene la ubicacion</string>
+    <string name="mito_guardado">Mito guardado</string>
 </resources>
