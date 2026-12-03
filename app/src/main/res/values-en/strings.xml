@@ -1,25 +1,34 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">practica-ud2-pmpdm-miguelAngelPrieto</string>
-    <string name="tvTituloMainActivity">Myths</string>
-    <string name="tituloDetalleActivity">Information about the myth/legend</string>
-    <string name="tituloFormularioActivity">New Myth/Legend</string>
-    <string name="textNombre">Name</string>
-    <string name="textUbicacion">Location</string>
-    <string name="textTipologia">Typology</string>
-    <string name="textVeracidad">Veracity/basis</string>
-    <string name="botonMainActivity">Add</string>
-    <string name="botonGuardar">Save</string>
-    <string name="botonCancelar">Cancel</string>
-    <string name="botonBorrar">Delete</string>
-    <string name="textoInvestigacion">Investigated/visited</string>
-    <string name="textVerificado">verified</string>
-    <string name="rbFiccion">Fiction</string>
-    <string name="rbHechos">Inspired by true events</string>
-    <string name="rbSinexp">without explanation</string>
-    <string name="rbMitologia">Mythology</string>
-    <string name="tvListaVacia">Empty list</string>
-    <string name="txErrorTitle">Fill in the title</string>
-    <string name="txErrorLocate">Fill in the location</string>
 
+    <string name="mainTitle">Myths</string>
+    <string name="detailsTitle">Information about the myth/legend</string>
+    <string name="addMythTitle">New Myth/Legend</string>
+
+    <string name="nameLabel">Name</string>
+    <string name="locationLabel">Location</string>
+    <string name="typologyLabel">Typology</string>
+    <string name="veracityLabel">Veracity/basis</string>
+
+    <string name="addButton">Add</string>
+    <string name="saveButton">Save</string>
+    <string name="cancelButton">Cancel</string>
+    <string name="deleteButton">Delete</string>
+
+    <string name="investigationLabel">Investigated/visited</string>
+    <string name="verifiedLabel">Verified</string>
+
+    <string name="rbFiction">Fiction</string>
+    <string name="rbRealEvents">Inspired by true events</string>
+    <string name="rbUnexplained">Without explanation</string>
+    <string name="rbMythology">Mythology</string>
+
+    <string name="emptyListText">Empty list</string>
+
+    <string name="errorTitle">Fill in the title</string>
+    <string name="errorLocation">Fill in the location</string>
+    <string name="investigated">Under investigation</string>
+    <string name="notInvestigated">Not investigated</string>
+
+    <string name="mythSaved">Saved myth</string>
 </resources>

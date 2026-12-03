@@ -1,6 +1,6 @@
 package es.etg.pmdm.map.ud2
 
-object Mitologia {
+object Mythology {
     val myths = mutableListOf(
         Myth(1,"La santa campaña","Galicia,España","Floclore y tradicíon oral","Inspirada en hechos reales",true),
         Myth(2,"El minotauro de Creta","Cnosos,Crecia","Mitología antigua","Ficción/Mitologia",true),
@@ -16,10 +16,10 @@ object Mitologia {
         it.id==id
     }
     fun delete(id:Int){
-        Myth.removeAll(){it.id ==id}
+        myths.removeAll(){it.id ==id}
 
     }
     fun deleteAll(){
-        Myth.clear()
+        myths.clear()
     }
 }

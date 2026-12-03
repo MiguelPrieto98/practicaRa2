@@ -15,9 +15,27 @@ class DatailsActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(binding.root)
-        binding.buttonBorrar.setOnClickListener {
-            startActivity(Intent(this, MainActivity::class.java))
+        val id = intent.getIntExtra(EXTRA_ID,-1)
+
+        val myth= Mythology.search(id)
+
+        if(myth==null){
+            finish()
+            return
+        }
+        binding.textNameDetails.text=myth.name
+        binding.textLocationDetails.text=myth.location
+        binding.textTipology.text=myth.typology
+        binding.textVeracityDetails.text=myth.truthfulness
+        binding.textResarchedText.text =getString(if(myth.investigated)R.string.investigated else R.string.notInvestigated)
+        binding.buttonDelete.setOnClickListener {
+           // delete(myth)
         }
 
+
+    }
+
+    companion object {
+        const val EXTRA_ID = "id_myth"
     }
 }

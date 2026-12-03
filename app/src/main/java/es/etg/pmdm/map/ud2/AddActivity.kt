@@ -1,6 +1,5 @@
 package es.etg.pmdm.map.ud2
 
-import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
@@ -16,43 +15,44 @@ class AddActivity : AppCompatActivity() {
         binding = ActivityAddBinding.inflate(layoutInflater)
         enableEdgeToEdge()
         setContentView(binding.root)
-        binding.buttonGuardar.setOnClickListener {
-            startActivity(Intent(this, MainActivity::class.java))
+        binding.buttonSavedAdd.setOnClickListener {
+            save()
 
         }
-        binding.buttonCancelar.setOnClickListener {
-            startActivity(Intent(this, MainActivity::class.java))
+        binding.buttonCancelAdd.setOnClickListener {
+           finish()
         }
 
 
     }
 
     private fun save() {
-        val name = binding.edNombre.text.toString().trim()
-        val locate = binding.edUbicacionFormulario.text.toString().trim()
+        val name = binding.edNameAdd.text.toString().trim()
+        val locate = binding.edLocationAdd.text.toString().trim()
         if (name.isEmpty()) {
-            binding.edNombre.error = getString(R.string.txErrorTitle)
-            binding.edNombre.requestFocus()
+            binding.edNameAdd.error = getString(R.string.errorTitle)
+            binding.edNameAdd.requestFocus()
             return
         }
         if (locate.isEmpty()) {
-            binding.edNombre.error = getString(R.string.txErrorTitle)
-            binding.edNombre.requestFocus()
+            binding.edLocationAdd.error = getString(R.string.errorLocation)
+            binding.edLocationAdd.requestFocus()
             return
         }
-        val typology = binding.spinnerTipologia.selectedItem.toString()
-        val veracity = when (binding.radioGroupVeracidad.checkedRadioButtonId){
+        val typology = binding.spinnerTypology.selectedItem.toString()
+        val veracity = when (binding.radioGroupVeracityAdd.checkedRadioButtonId){
 
-            R.id.rbFiccion ->getString(R.string.rbFiccion)
-            R.id.rbHechos ->getString(R.string.rbHechos)
-            R.id.rbMitilogy->getString(R.string.rbMitologia)
+            R.id.rbFictionAdd ->getString(R.string.rbFiction)
+            R.id.rbRhAdd ->getString(R.string.rbRealEvents)
+            R.id.rbMitilogy->getString(R.string.rbMythology)
 
-            else-> getString(R.string.rbSinexp)
+            else-> getString(R.string.rbUnexplained)
         }
-        val verified = binding.verificadoFormulario.isChecked
-        Mitologia.add(name, locate,typology,veracity,verified)
-        Toast.makeText(this,R.string.mito_guardado, Toast.LENGTH_SHORT).show()
+        val verified = binding.verifiedAdd.isChecked
+        Mythology.add(name, locate,typology,veracity,verified)
+        Toast.makeText(this,R.string.mythSaved, Toast.LENGTH_SHORT).show()
         finish()
     }
+
 }
 

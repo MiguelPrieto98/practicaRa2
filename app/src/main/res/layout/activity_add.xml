@@ -13,107 +13,107 @@
         android:padding="16dp">
 
         <TextView
-            android:id="@+id/textTituloFormulario"
+            android:id="@+id/textaddTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="24dp"
-            android:text="@string/tituloFormularioActivity" />
+            android:text="@string/addMythTitle" />
 
         <TextView
-            android:id="@+id/textNombreFormulario"
+            android:id="@+id/textaddname"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/textNombre" />
+            android:text="@string/nameLabel" />
 
         <EditText
-            android:id="@+id/edNombre"
+            android:id="@+id/edNameAdd"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
-            android:hint="@string/textNombre"
-            android:importantForAutofill="yes"
             android:autofillHints="name"
-            android:inputType="text" />
+            android:hint="@string/nameLabel"
+            android:importantForAutofill="yes"
+            android:inputType="text"
+            android:minHeight="48dp" />
 
         <TextView
-            android:id="@+id/textUbicacionFormulario"
+            android:id="@+id/textLocateAdd"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="@string/textUbicacion" />
+            android:text="@string/locationLabel" />
 
         <EditText
-            android:id="@+id/edUbicacionFormulario"
+            android:id="@+id/edLocationAdd"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
-            android:hint="@string/textUbicacion"
-            android:importantForAutofill="yes"
             android:autofillHints="postalAddress"
-            android:inputType="text" />
+            android:hint="@string/locationLabel"
+            android:importantForAutofill="yes"
+            android:inputType="text"
+            android:minHeight="48dp" />
 
         <TextView
-            android:id="@+id/textTipologiaFormulario"
+            android:id="@+id/textTypologyAdd"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="@string/textTipologia" />
+            android:text="@string/typologyLabel" />
 
         <Spinner
-            android:id="@+id/spinnerTipologia"
+            android:id="@+id/spinnerTypology"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            android:entries="@array/tipologia" />
+            android:entries="@array/typology" />
 
         <TextView
-            android:id="@+id/tvVeracidad"
+            android:id="@+id/textVeracityAdd"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="@string/textVeracidad" />
+            android:text="@string/veracityLabel" />
 
         <RadioGroup
-            android:id="@+id/radioGroupVeracidad"
+            android:id="@+id/radioGroupVeracityAdd"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:checkedButton="@id/rbFiccion"
+            android:checkedButton="@id/rbFictionAdd"
             android:orientation="vertical">
 
             <RadioButton
-                android:id="@+id/rbFiccion"
+                android:id="@+id/rbFictionAdd"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:minHeight="48dp"
-                android:text="@string/rbFiccion" />
+                android:text="@string/rbFiction" />
 
             <RadioButton
-                android:id="@+id/rbHechos"
+                android:id="@+id/rbRhAdd"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:minHeight="48dp"
-                android:text="@string/rbHechos" />
+                android:text="@string/rbRealEvents" />
 
             <RadioButton
                 android:id="@+id/rbMitilogy"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:minHeight="48dp"
-                android:text="@string/rbMitologia" />
+                android:text="@string/rbMythology" />
 
             <RadioButton
-                android:id="@+id/rbSinExp"
+                android:id="@+id/rbUnexplainedAdd"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:minHeight="48dp"
-                android:text="@string/rbSinexp" />
+                android:text="@string/rbUnexplained" />
         </RadioGroup>
 
         <CheckBox
-            android:id="@+id/verificadoFormulario"
+            android:id="@+id/verifiedAdd"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:minHeight="48dp"
-            android:text="@string/textVerificado" />
+            android:text="@string/verifiedLabel" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -122,19 +122,19 @@
             android:orientation="horizontal">
 
             <Button
-                android:id="@+id/buttonGuardar"
+                android:id="@+id/buttonSavedAdd"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="@string/botonGuardar" />
+                android:text="@string/saveButton" />
 
             <Button
-                android:id="@+id/buttonCancelar"
+                android:id="@+id/buttonCancelAdd"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
                 android:layout_weight="1"
-                android:text="@string/botonCancelar" />
+                android:text="@string/cancelButton" />
         </LinearLayout>
 
     </LinearLayout>

@@ -8,81 +8,81 @@
     tools:context=".DatailsActivity">
 
     <TextView
-        android:id="@+id/textTituloDetalles"
+        android:id="@+id/textTitleDetails"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginTop="16dp"
-        android:text="@string/tituloDetalleActivity"
+        android:text="@string/detailsTitle"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
-        android:id="@+id/textNameDetalles"
+        android:id="@+id/textNameDetails"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="25dp"
         android:layout_marginTop="10dp"
         android:text="TextView"
-        app:layout_constraintStart_toStartOf="@+id/imgDetalles"
-        app:layout_constraintTop_toBottomOf="@+id/imgDetalles" />
+        app:layout_constraintStart_toStartOf="@+id/imgDetails"
+        app:layout_constraintTop_toBottomOf="@+id/imgDetails" />
 
     <Button
-        android:id="@+id/buttonBorrar"
+        android:id="@+id/buttonDelete"
         android:layout_width="320dp"
         android:layout_height="48dp"
         android:layout_marginBottom="40dp"
-        android:text="@string/botonBorrar"
+        android:text="@string/deleteButton"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
 
     <ImageView
-        android:id="@+id/imgDetalles"
+        android:id="@+id/imgDetails"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="74dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@drawable/panteon" />
+        app:srcCompat="@drawable/pantheon" />
 
     <TextView
-        android:id="@+id/textUbicacionDetalles"
+        android:id="@+id/textLocationDetails"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="10dp"
         android:text="TextView"
-        app:layout_constraintStart_toStartOf="@+id/textNameDetalles"
-        app:layout_constraintTop_toBottomOf="@+id/textNameDetalles" />
+        app:layout_constraintStart_toStartOf="@+id/textNameDetails"
+        app:layout_constraintTop_toBottomOf="@+id/textNameDetails" />
 
     <TextView
-        android:id="@+id/tvTipologia"
+        android:id="@+id/textTipology"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="299dp"
         android:layout_marginEnd="1dp"
         android:text="TextView"
-        app:layout_constraintEnd_toEndOf="@+id/tvVeraciadadDetalles"
+        app:layout_constraintEnd_toEndOf="@+id/textVeracityDetails"
         app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
-        android:id="@+id/tvVeraciadadDetalles"
+        android:id="@+id/textVeracityDetails"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="1dp"
         android:layout_marginBottom="5dp"
         android:text="TextView"
-        app:layout_constraintBottom_toTopOf="@+id/tvInvestigado"
-        app:layout_constraintStart_toStartOf="@+id/tvInvestigado" />
+        app:layout_constraintBottom_toTopOf="@+id/textResarchedText"
+        app:layout_constraintStart_toStartOf="@+id/textResarchedText" />
 
     <TextView
-        android:id="@+id/tvInvestigado"
+        android:id="@+id/textResarchedText"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="23dp"
         android:layout_marginTop="31dp"
         android:text="TextView"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/tvTipologia" />
+        app:layout_constraintTop_toBottomOf="@+id/textTipology" />
 </androidx.constraintlayout.widget.ConstraintLayout>

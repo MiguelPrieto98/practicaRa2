@@ -8,19 +8,19 @@
     tools:context=".MainActivity">
 
     <TextView
-        android:id="@+id/tituloMainActivity"
+        android:id="@+id/textMainActivyty"
         android:layout_width="367dp"
         android:layout_height="19dp"
         android:layout_marginStart="16dp"
         android:layout_marginTop="28dp"
         android:layout_marginBottom="3dp"
-        android:text="@string/tvTituloMainActivity"
-        app:layout_constraintBottom_toTopOf="@+id/listaMainActivity"
+        android:text="@string/mainTitle"
+        app:layout_constraintBottom_toTopOf="@+id/listMainActivity"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
     <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/listaMainActivity"
+        android:id="@+id/listMainActivity"
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:layout_marginStart="21dp"
@@ -28,26 +28,26 @@
         android:layout_marginBottom="11dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="@+id/tituloMainActivity"
-        app:layout_constraintTop_toBottomOf="@+id/tituloMainActivity" />
+        app:layout_constraintStart_toStartOf="@+id/textMainActivyty"
+        app:layout_constraintTop_toBottomOf="@+id/textMainActivyty" />
 
     <com.google.android.material.floatingactionbutton.FloatingActionButton
-        android:id="@+id/btSumar"
+        android:id="@+id/btAddMa"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginEnd="4dp"
         android:layout_marginBottom="5dp"
         android:clickable="true"
-        android:contentDescription="@string/botonMainActivity"
-        app:layout_constraintBottom_toBottomOf="@+id/listaMainActivity"
-        app:layout_constraintEnd_toEndOf="@+id/listaMainActivity"
+        android:contentDescription="@string/addButton"
+        app:layout_constraintBottom_toBottomOf="@+id/listMainActivity"
+        app:layout_constraintEnd_toEndOf="@+id/listMainActivity"
         app:srcCompat="@android:drawable/ic_input_add" />
 
     <TextView
-        android:id="@+id/tvListaVacia"
+        android:id="@+id/tvListEmpty"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/rbSinexp"
+        android:text="@string/emptyListText"
         android:visibility="gone"
         app:layout_constraintBottom_toTopOf="parent"
         app:layout_constraintEnd_toStartOf="parent"

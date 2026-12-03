@@ -1,10 +1,10 @@
 package es.etg.pmdm.map.ud2
 
-data class Mito(
+data class Myth(
     val id : Int,
-    val nombre:String,
-    val ubicacion: String,
-    val tipologia:String,
-    val veracidad:String,
-    val investigado: Boolean
+    val name:String,
+    val location: String,
+    val typology:String,
+    val truthfulness:String,
+    val investigated: Boolean
 )

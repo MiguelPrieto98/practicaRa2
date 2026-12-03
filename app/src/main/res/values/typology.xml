@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:locate="es">
 
-    <string-array name="t">
+    <string-array name="typology">
         <item>Folclore y tradición oral.</item>
         <item>Mitología antigua.</item>
         <item>Leyenda urbana.</item>

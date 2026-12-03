@@ -1,24 +1,34 @@
 <resources>
     <string name="app_name">practica-ud2-pmpdm-miguelAngelPrieto</string>
-    <string name="tvTituloMainActivity">Mitos</string>
-    <string name="tituloDetalleActivity">Infomacion sobre el Mito/leyenda</string>
-    <string name="tituloFormularioActivity">Nuevo Mito/Leyenda</string>
-    <string name="textNombre">Nombre</string>
-    <string name="textUbicacion">Ubicación</string>
-    <string name="textTipologia">Tipologia</string>
-    <string name="textVeracidad">Veracidad/base</string>
-    <string name="botonMainActivity">añadir</string>
-    <string name="botonGuardar">Guardar</string>
-    <string name="botonCancelar">Cancelar</string>
-    <string name="botonBorrar">Borrar</string>
-    <string name="textoInvestigacion">Invetigado/visitado</string>
-    <string name="textVerificado">Verificado</string>
-    <string name="rbFiccion">Ficción</string>
-    <string name="rbHechos">Inspirado en hechos reales</string>
-    <string name="rbSinexp">Sin explicacion</string>
-    <string name="rbMitologia">Mitologia</string>
-    <string name="tvListaVacia">Lista Vacia</string>
-    <string name="txErrorTitle">Rellene el titulo</string>
-    <string name="txErrorLocate">Rellene la ubicacion</string>
-    <string name="mito_guardado">Mito guardado</string>
+
+    <string name="mainTitle">Mitos</string>
+    <string name="detailsTitle">Infomacion sobre el Mito/leyenda</string>
+    <string name="addMythTitle">Nuevo Mito/Leyenda</string>
+
+    <string name="nameLabel">Nombre</string>
+    <string name="locationLabel">Ubicación</string>
+    <string name="typologyLabel">Tipologia</string>
+    <string name="veracityLabel">Veracidad/base</string>
+
+    <string name="addButton">añadir</string>
+    <string name="saveButton">Guardar</string>
+    <string name="cancelButton">Cancelar</string>
+    <string name="deleteButton">Borrar</string>
+
+    <string name="investigationLabel">Invetigado/visitado</string>
+    <string name="verifiedLabel">Verificado</string>
+
+    <string name="rbFiction">Ficción</string>
+    <string name="rbRealEvents">Inspirado en hechos reales</string>
+    <string name="rbUnexplained">Sin explicacion</string>
+    <string name="rbMythology">Mitologia</string>
+
+    <string name="emptyListText">Lista Vacia</string>
+
+    <string name="errorTitle">Rellene el titulo</string>
+    <string name="errorLocation">Rellene la ubicacion</string>
+    <string name="investigated">Investigado</string>
+    <string name="notInvestigated">No investigado</string>
+
+    <string name="mythSaved">Mito guardado</string>
 </resources>
