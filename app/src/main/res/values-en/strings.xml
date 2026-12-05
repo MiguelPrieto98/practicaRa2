@@ -32,4 +32,11 @@
 
     <string name="mythSaved">Saved myth</string>
     <string name="btReturn">Return</string>
+    <string name="deleteAll">Dellete all</string>
+    <string name="about">about</string>
+    <string name="about_message">" MythApp - Myth management application"</string>
+    <string name="delete_myth">Do you really want to delete %1$s??</string>
+    <string name="confirm_delete">delete myth</string>
+    <string name="cancel">cancel</string>
+    <string name="delete">delete myth</string>
 </resources>

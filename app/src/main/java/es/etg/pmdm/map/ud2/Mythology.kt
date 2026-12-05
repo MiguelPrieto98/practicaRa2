@@ -22,4 +22,5 @@ object Mythology {
     fun deleteAll(){
         myths.clear()
     }
+
 }

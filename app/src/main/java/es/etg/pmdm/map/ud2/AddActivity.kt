@@ -3,6 +3,7 @@ package es.etg.pmdm.map.ud2
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import es.etg.pmdm.map.ud2.databinding.ActivityAddBinding
 
@@ -53,6 +54,7 @@ class AddActivity : AppCompatActivity() {
         Toast.makeText(this,R.string.mythSaved, Toast.LENGTH_SHORT).show()
         finish()
     }
+
 
 }
 

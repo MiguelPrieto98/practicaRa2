@@ -32,4 +32,11 @@
 
     <string name="mythSaved">Mito guardado</string>
     <string name="btReturn">Volver</string>
+    <string name="deleteAll">Borrar todos</string>
+    <string name="about">acerca de</string>
+    <string name="about_message">MythApp - Aplicación de gestión de mitos</string>
+    <string name="delete_myth">¿Seguro que quieres borrar %1$s?</string>
+    <string name="confirm_delete">mito borrado</string>
+    <string name="cancel">cancelar</string>
+    <string name="delete">borrar mito</string>
 </resources>
