@@ -13,7 +13,7 @@ import es.etg.pmdm.map.ud2.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
-    val adapter = MythAdapter(Mythology.myths) {}
+    val adapter = MythAdapter(Mythology.myths) {myth -> openDetails(myth)}
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)

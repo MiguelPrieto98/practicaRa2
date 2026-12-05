@@ -31,6 +31,9 @@ class DatailsActivity : AppCompatActivity() {
         binding.buttonDelete.setOnClickListener {
            // delete(myth)
         }
+        binding.returnBt.setOnClickListener {
+            finish()
+        }
 
 
     }

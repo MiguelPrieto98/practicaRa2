@@ -13,76 +13,94 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginTop="16dp"
+        android:layout_marginBottom="21dp"
         android:text="@string/detailsTitle"
+        app:layout_constraintBottom_toTopOf="@+id/imgDetails"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <TextView
-        android:id="@+id/textNameDetails"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="25dp"
-        android:layout_marginTop="10dp"
-        android:text="TextView"
-        app:layout_constraintStart_toStartOf="@+id/imgDetails"
-        app:layout_constraintTop_toBottomOf="@+id/imgDetails" />
-
     <Button
         android:id="@+id/buttonDelete"
-        android:layout_width="320dp"
-        android:layout_height="48dp"
-        android:layout_marginBottom="40dp"
+        android:layout_width="229dp"
+        android:layout_height="70dp"
+        android:layout_marginBottom="65dp"
         android:text="@string/deleteButton"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textResarchedText" />
 
     <ImageView
         android:id="@+id/imgDetails"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="74dp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="60dp"
+        android:layout_marginEnd="60dp"
+        android:layout_marginBottom="7dp"
+        android:src="@mipmap/panteon"
+        app:layout_constraintBottom_toTopOf="@+id/textNameDetails"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textTitleDetails"
         app:srcCompat="@drawable/pantheon" />
 
     <TextView
         android:id="@+id/textLocationDetails"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
         android:text="TextView"
+        app:layout_constraintBottom_toTopOf="@+id/textTipology"
         app:layout_constraintStart_toStartOf="@+id/textNameDetails"
         app:layout_constraintTop_toBottomOf="@+id/textNameDetails" />
+
+    <TextView
+        android:id="@+id/textNameDetails"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="35dp"
+        android:layout_marginBottom="1dp"
+        android:text="TextView"
+        app:layout_constraintBottom_toTopOf="@+id/textLocationDetails"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imgDetails" />
 
     <TextView
         android:id="@+id/textTipology"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="299dp"
-        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="1dp"
         android:text="TextView"
-        app:layout_constraintEnd_toEndOf="@+id/textVeracityDetails"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintBottom_toTopOf="@+id/textVeracityDetails"
+        app:layout_constraintStart_toStartOf="@+id/textLocationDetails"
+        app:layout_constraintTop_toBottomOf="@+id/textLocationDetails" />
 
     <TextView
         android:id="@+id/textVeracityDetails"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="1dp"
-        android:layout_marginBottom="5dp"
         android:text="TextView"
         app:layout_constraintBottom_toTopOf="@+id/textResarchedText"
-        app:layout_constraintStart_toStartOf="@+id/textResarchedText" />
+        app:layout_constraintStart_toStartOf="@+id/textTipology"
+        app:layout_constraintTop_toBottomOf="@+id/textTipology" />
 
     <TextView
         android:id="@+id/textResarchedText"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="23dp"
-        android:layout_marginTop="31dp"
+        android:layout_marginBottom="302dp"
         android:text="TextView"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textTipology" />
+        app:layout_constraintBottom_toTopOf="@+id/buttonDelete"
+        app:layout_constraintStart_toStartOf="@+id/textVeracityDetails"
+        app:layout_constraintTop_toBottomOf="@+id/textVeracityDetails" />
+
+    <Button
+        android:id="@+id/returnBt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="21dp"
+        android:text="@string/btReturn"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
