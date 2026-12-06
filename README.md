@@ -307,9 +307,35 @@ Todos los mitos se eliminan correctamente y se muestra el mensaje de lista vací
 
 ## Matriz de configuraciones
 
-(Aquí pondrás las capturas de inglés, modo oscuro, giro, letra grande, etc.)
+### 1 Telefono modo ocuro 
+![Captura](img/dm-1.png)
+![Captura](img/dm-2.png)
+![Captura](img/dm-3.png)
+![Captura](img/dm-4.png)
+![Captura](img/dm-5.png)
+### 2 Cambiar idioma del la apliacion 
+![captura](img/cl-1.png)
+![captura](img/cl-2.png)
+![captura](img/cl-3.png)
+### 3 Tamaño de la letras
+![captura](img/cf-1.png)
+![captura](img/cf-3.png)
+![captura](img/cf-2.png)
+### 4 Girar Disposirivo
+![captura](img/tg-1.png)
+![captura](img/tg-2.png)
+![captura](img/tg-3.png)
+### 5 Girar dispositivo mientras añades mito
+![captura](img/pg-1.png)
+![captura](img/pg-2.png)
+### 6 cerrar proceso
+![captura](img/cp-1.png)
+![captura](img/cp-2.png)
+
+
 
 ## Problemas conocidos
+
 ### Defecto 1: Validación incorrecta de campos obligatorios
 
 #### Problema detectado
@@ -318,20 +344,36 @@ Al intentar guardar un mito con los campos obligatorios vacíos, el mensaje de e
 
 #### Corrección aplicada
 
-Se modificó la validación para asignar el foco al primer campo incorrecto y detener el proceso de guardado.
+Se intentto  modificar la validación para asignar el foco al primer campo incorrecto y detener el proceso de guardado pero probocaba un erro inexplicable el cual consitia en no poder compliar la aplicacion que faltaba algo de red hat y algo  con visula estudio code cual no estoy usanod en la aplicacion por lo que tuve que desistalar android estudio y volver a instalarlo por lo que decidi que el error se queda sin solucionar 
+jlink executable
+C:\Users\migue\.vscode\extensions\redhat.java-1.58.0-win32-x64\jre\25.0.4.1-win32-x86_64\bin\jlink.exe
+does not exist
 
 #### Resultado
 
-Los mensajes de error se muestran correctamente y el usuario puede identificar qué campo debe completar.
+El erro sigue sin solucionarse
 ### Defecto 2: Al Usar borrar todo no se actualiza al momento 
 
 #### Problema detectado
 
- Al usar la funcion borrar todo del menu solo se muestra que se ha borrado todo al meterse al formulaio y volver a mainActivity
+ Al usar la funcion borrar todo del menu solo se muestra que se ha borrado todo al meterse al formulaio y volver a mainActivity, tampoco lo corregi por que no saber por que pasa y por el error tan raro expuesto en el caso anterior que me paso dos veces una en la fase 7 y otra en la fase 9
 
 #### Corrección aplicada
 
 Sin correccion.
+
+#### Resultado
+
+El problema no se ha corregido.
+### Defecto 3: Al girar el telefono dendro de la pantalla de detalle no se ve la parte superior de la pantalla
+
+#### Problema detectado
+
+Al girar el teleno a formato horizontal en la actividad details el contenido de la misma pasa a desaparecer y reaparecer al volver a modo vertial por el tamaño o el layaut no lo tengo claro
+
+#### Corrección aplicada
+
+Sin correccion. Por lo explicado en el punto 1 y 2.
 
 #### Resultado
 
