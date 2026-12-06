@@ -30,16 +30,20 @@ class AddActivity : AppCompatActivity() {
     private fun save() {
         val name = binding.edNameAdd.text.toString().trim()
         val locate = binding.edLocationAdd.text.toString().trim()
+        var complete = true
         if (name.isEmpty()) {
             binding.edNameAdd.error = getString(R.string.errorTitle)
+            complete=false
             binding.edNameAdd.requestFocus()
             return
         }
         if (locate.isEmpty()) {
             binding.edLocationAdd.error = getString(R.string.errorLocation)
+            complete=false
             binding.edLocationAdd.requestFocus()
-            return
+           return
         }
+        if(!complete)return
         val typology = binding.spinnerTypology.selectedItem.toString()
         val veracity = when (binding.radioGroupVeracityAdd.checkedRadioButtonId){
 

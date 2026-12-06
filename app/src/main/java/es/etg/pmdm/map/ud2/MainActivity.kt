@@ -17,7 +17,7 @@ import es.etg.pmdm.map.ud2.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
-    val adapter = MythAdapter(Mythology.myths) {myth -> openDetails(myth)}
+    val adapter = MythAdapter(Mythology.myths) { myth -> openDetails(myth) }
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
@@ -30,15 +30,14 @@ class MainActivity : AppCompatActivity() {
         binding.btAddMa.setOnClickListener {
             startActivity(Intent(this, AddActivity::class.java))
         }
-
-
     }
-    private fun openDetails(myth: Myth){
+
+    private fun openDetails(myth: Myth) {
         val intent = Intent(this, DatailsActivity::class.java)
-        intent.putExtra(DatailsActivity.EXTRA_ID,myth.id)
+        intent.putExtra(DatailsActivity.EXTRA_ID, myth.id)
         startActivity(intent)
     }
-    
+
 
     override fun onResume() {
         super.onResume()
@@ -46,32 +45,33 @@ class MainActivity : AppCompatActivity() {
 
     }
 
-
     private fun updateList() {
         adapter.notifyDataSetChanged()
         binding.tvListEmpty.visibility = if (Mythology.myths.isEmpty()) View.VISIBLE else View.GONE
     }
 
     override fun onCreateOptionsMenu(menu: Menu?): Boolean {
-        menuInflater.inflate(R.menu.menu,menu)
+        menuInflater.inflate(R.menu.menu, menu)
         return true
     }
 
     override fun onOptionsItemSelected(item: MenuItem): Boolean {
-        return when(item.itemId){
-            R.id.option_delete_all->{
+        return when (item.itemId) {
+            R.id.option_delete_all -> {
                 deleteAll()
                 true
             }
-            R.id.option_about->{
+
+            R.id.option_about -> {
                 showAbaout()
                 true
             }
+
             else -> super.onOptionsItemSelected(item)
         }
-
     }
-    private fun showAbaout(){
+
+    private fun showAbaout() {
         Toast.makeText(this, getString(R.string.about_message), Toast.LENGTH_LONG).show()
 
     }
