@@ -30,9 +30,10 @@ La aplicación permite:
 
 ## Requisitos
 
-- Android Studio: Rabbit 2 2026.2.2 patch 3
-- Android mínimo: API 24 (Android 7.0)
-- Dispositivos de prueba: Pixel 9 pro xl y Pixel 10 pro xl
+- Android Studio: Rabbit 2 2026.2.2 patch 3.
+- Android mínimo: API 24 (Android 7.0).
+- Android recomendado: API 36.
+- Dispositivos de prueba: Pixel 9 pro XL y Pixel 10 pro XL.
 
 ## Compilación e instalación
 
@@ -43,12 +44,12 @@ La aplicación permite:
 
 ## Clases principales
 
-- MainActivity
-- AddActivity
-- DatailsActivity
-- Myth
-- Mythology
-- MythAdapter
+- MainActivity.
+- AddActivity.
+- DatailsActivity.
+- Myth.
+- Mythology.
+- MythAdapter.
 
 ## Pruebas realizadas
 
@@ -72,15 +73,17 @@ La aplicación se inicia correctamente y muestra los tres mitos iniciales.
 ### Evidencia
 ![Pantalla principal](img/prueba_1.png)
 
-## Caso 2: Pulsar +
+## Caso 2: Pulsar el botón +
 
 ### Pasos
 
-1. Pulsar el botor +.
+1. Abrir la aplicación.
+2. Pulsar el botón +.
+3. Ver la pantalla del formulario.
 
 ### Resultado esperado
 
-Se muestra la pantalla del formulario con los campos para rellenar 
+Se muestra la pantalla del formulario con los campos para rellenar. 
 
 ### Resultado obtenido
 
@@ -91,24 +94,24 @@ Se muestra el formulario de creación de mitos con todos sus campos y opciones d
 - Correcto.
 ### Evidencia
 ![Pantalla principal](img/prueba_2.png)
-## Caso 3: Guardar con el formulario vacio
+## Caso 3: Guardar con el formulario vacío
 
 ### Pasos
 
-1. Abri formualario 
-2. Pulsar Guardar sin introducir nigun dato en los campos de texto
+1. Abrir el formulario.
+2. Pulsar Guardar sin introducir ningún dato en los campos de texto.
 
 ### Resultado esperado
 
-No se guarda y avisa que esta vacio el formularo
+No se guarda y avisa que esta vacío el formulario.
 
 ### Resultado obtenido
 
-No se guarda y avisa que esta vacio el formulario
+No se guarda y avisa que esta vacío el formulario.
 
 ### Estado
 
-- Defectuoso: solo muestra un icono de  eror en el primer recuadro de texto
+- Defectuoso: solo muestra un icono de error en el primer recuadro de texto.
 
 ### Evidencia
 
@@ -117,17 +120,17 @@ No se guarda y avisa que esta vacio el formulario
 
 ### Pasos
 
-1. Abrir la aplicacion
-2. Entrar en el formulario
-3. Rellenar titulo del mito
-4. Pulsar Guardar
+1. Abrir la aplicación.
+2. Entrar en el formulario.
+3. Rellenar título de un mito.
+4. Pulsar Guardar.
 
 ### Resultado esperado
 
-El mito no se guarda salta el aviso localicacion vacia
+El mito no se guarda salta el aviso localización vacía.
 
 ### Resultado obtenido
-El mito no se guarda salta el aviso localicacion vacia
+El mito no se guarda salta el aviso localización vacía.
 
 ### Estado
 
@@ -136,13 +139,13 @@ El mito no se guarda salta el aviso localicacion vacia
 ### Evidencia
 
 ![Captura](img/prueba_4.png)
-## Caso 5: Rellenar solo la ubicacion
+## Caso 5: Rellenar solo la ubicación
 
 ### Pasos
 
 1. Abrir el formulario.
 2. Introducir un nombre.
-3.  Rellenar la ubiacion del mito
+3. Rellenar la ubicación del mito.
 4. Pulsar Guardar.
 
 ### Resultado esperado
@@ -155,7 +158,7 @@ Se muestra un error en el campo Ubicación y el mito no se guarda.
 
 ### Estado
 
-- Correcto
+- Correcto.
 ### Evidencia
 
 ![Captura](img/prueba_5.png)
@@ -297,41 +300,45 @@ Todos los mitos se eliminan correctamente y se muestra el mensaje de lista vací
 
 ### Estado
 
-- Correcto.
+- Defectuoso: no se actualiza la pantalla al momento hay que cambiar de actividad.
 
 ### Evidencia
 
 ![Captura](img/prueba_11-1.png)
 ![Captura](img/prueba_11-2.png)
 
-
 ## Matriz de configuraciones
 
-### 1 Telefono modo ocuro 
+### 1 Teléfono modo oscuro 
+- Tema oscuro: Ajustes → Pantalla → Tema oscuro.
 ![Captura](img/dm-1.png)
 ![Captura](img/dm-2.png)
 ![Captura](img/dm-3.png)
 ![Captura](img/dm-4.png)
 ![Captura](img/dm-5.png)
-### 2 Cambiar idioma del la apliacion 
+### 2 Cambiar idioma de la aplicación 
+- Inglés: Ajustes → Sistema → Idiomas → Añadir español.
 ![captura](img/cl-1.png)
 ![captura](img/cl-2.png)
 ![captura](img/cl-3.png)
-### 3 Tamaño de la letras
+### 3 Tamaño de las letras
+- Letra grande: Ajustes → Pantalla → Tamaño de fuente → Aumentar.
 ![captura](img/cf-1.png)
 ![captura](img/cf-3.png)
 ![captura](img/cf-2.png)
-### 4 Girar Disposirivo
+### 4 Girar dispositivo
+- Giro del dispositivo: Activar la rotación automática desde el panel de ajustes rápidos.
 ![captura](img/tg-1.png)
 ![captura](img/tg-2.png)
 ![captura](img/tg-3.png)
-### 5 Girar dispositivo mientras añades mito
+### 5 Girar dispositivo mientras añades un mito
+- Giro con diálogo abierto: Abrir el diálogo y activar la rotación automática o girar el dispositivo.
 ![captura](img/pg-1.png)
 ![captura](img/pg-2.png)
-### 6 cerrar proceso
+### 6 Cerrar proceso
+- Cerrar proceso: Ajustes → Aplicaciones → Seleccionar aplicación → Forzar detención.
 ![captura](img/cp-1.png)
 ![captura](img/cp-2.png)
-
 
 
 ## Problemas conocidos
@@ -343,37 +350,40 @@ Todos los mitos se eliminan correctamente y se muestra el mensaje de lista vací
 Al intentar guardar un mito con los campos obligatorios vacíos, el mensaje de error no se mostraba correctamente.
 
 #### Corrección aplicada
+Se intentó modificar la validación para asignar el foco al primer campo incorrecto y detener el proceso de guardado. Sin embargo, al intentar ejecutar la aplicación desde Android Studio, empezó a aparecer un error relacionado con JLink y una extensión de Java de Visual Studio Code.
 
-Se intentto  modificar la validación para asignar el foco al primer campo incorrecto y detener el proceso de guardado pero probocaba un erro inexplicable el cual consitia en no poder compliar la aplicacion que faltaba algo de red hat y algo  con visula estudio code cual no estoy usanod en la aplicacion por lo que tuve que desistalar android estudio y volver a instalarlo por lo que decidi que el error se queda sin solucionar 
+El problema apareció de repente y no se consiguió averiguar por qué ocurría. Se intentó solucionarlo, pero llegó un momento en el que Android Studio no permitía compilar ni ejecutar la aplicación correctamente. Este mismo problema ya había ocurrido durante la fase 7 y volvió a aparecer en la fase 9.
+
+Por este motivo, decidí no continuar modificando el código para evitar provocar más problemas en el proyecto.
 jlink executable
 C:\Users\migue\.vscode\extensions\redhat.java-1.58.0-win32-x64\jre\25.0.4.1-win32-x86_64\bin\jlink.exe
 does not exist
 
 #### Resultado
 
-El erro sigue sin solucionarse
+El error sigue sin solucionarse.
 ### Defecto 2: Al Usar borrar todo no se actualiza al momento 
 
 #### Problema detectado
 
- Al usar la funcion borrar todo del menu solo se muestra que se ha borrado todo al meterse al formulaio y volver a mainActivity, tampoco lo corregi por que no saber por que pasa y por el error tan raro expuesto en el caso anterior que me paso dos veces una en la fase 7 y otra en la fase 9
+ Al usar la función borrar todo del menú solo se muestra que se ha borrado todo al meterse al formulario y volver a mainActivity, tampoco lo corregí porque no sabía por qué pasa y por el error tan raro expuesto en el caso anterior que me paso dos veces una en la fase 7 y otra en la fase 9.
 
 #### Corrección aplicada
 
-Sin correccion.
+Sin corrección.
 
 #### Resultado
 
 El problema no se ha corregido.
-### Defecto 3: Al girar el telefono dendro de la pantalla de detalle no se ve la parte superior de la pantalla
+### Defecto 3: Al girar el teléfono dentro de la pantalla de detalle no se ve la parte superior de la pantalla
 
 #### Problema detectado
 
-Al girar el teleno a formato horizontal en la actividad details el contenido de la misma pasa a desaparecer y reaparecer al volver a modo vertial por el tamaño o el layaut no lo tengo claro
+Al girar el teléfono a formato horizontal en la actividad details el contenido de la misma pasa a desaparecer y reaparecer al volver a modo vertical por el tamaño o el layout no lo tengo claro.
 
 #### Corrección aplicada
 
-Sin correccion. Por lo explicado en el punto 1 y 2.
+Sin corrección. Por lo explicado en el punto 1 y 2.
 
 #### Resultado
 
@@ -382,9 +392,8 @@ El problema no se ha corregido.
 ## Créditos
 
 - Iconos obtenidos de Material Symbols.
-- Imgane del panteon sacada de pagina de imagenes gratutitas 
-- Licencia Apache 2.0.
-- Codigo basado en el codigo  de la presentacion del RA2 proporcionado por el profesor
+- Imagen del Panteón obtenida de Flaticon. Licencia gratuita para uso personal o comercial con atribución.
+- Código basado en el código de la presentación del RA2 proporcionado por el profesor.
 
 ## Grupo
-- Miguel Ángel Prieto
+- Miguel Ángel Prieto.
