@@ -33,7 +33,9 @@ La aplicación permite:
 - Android Studio: Rabbit 2 2026.2.2 patch 3.
 - Android mínimo: API 24 (Android 7.0).
 - Android recomendado: API 36.
-- Dispositivos de prueba: Pixel 9 pro XL y Pixel 10 pro XL.
+- Dispositivos de prueba:
+  Virtuales: Pixel 9 pro XL y Pixel 10 pro XL.
+  Físico: Honor 9
 
 ## Compilación e instalación
 
