@@ -144,8 +144,8 @@ El mito no se guarda salta el aviso localización vacía.
 ### Pasos
 
 1. Abrir el formulario.
-2. Introducir un nombre.
-3. Rellenar la ubicación del mito.
+2. Introducir una ubiacion .
+3. Dejar sin rellenar el nombre.
 4. Pulsar Guardar.
 
 ### Resultado esperado
@@ -366,7 +366,7 @@ El error sigue sin solucionarse.
 
 #### Problema detectado
 
- Al usar la función borrar todo del menú solo se muestra que se ha borrado todo al meterse al formulario y volver a mainActivity, tampoco lo corregí porque no sabía por qué pasa y por el error tan raro expuesto en el caso anterior que me paso dos veces una en la fase 7 y otra en la fase 9.
+ Al usar la función borrar todo del menú solo se muestra que se ha borrado todo al meterse al formulario y volver a mainActivity, tampoco lo corregí No se consiguió identificar la causa durante el tiempo disponible para la práctica.
 
 #### Corrección aplicada
 
